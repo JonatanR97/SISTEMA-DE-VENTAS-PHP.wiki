@@ -51,7 +51,7 @@ Desarrollar un sistema que satisfaga las necesidades al usuario y en el que poda
 1. 	Presupuesto al Usuario
 ### Fase 2
 1. 	Recopilación de información.
-1. 	Especificaciones de los diagramas.
+
 ### Fase 3
 1. 	Presentación de los nuevos avances del software.
 1. 	Desarrollo de la base de datos.

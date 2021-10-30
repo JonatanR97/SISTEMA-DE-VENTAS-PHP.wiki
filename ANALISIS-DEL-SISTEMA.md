@@ -32,36 +32,6 @@ Como un aporte más presentamos una un sistema para gestión de inventario que l
 ## Objetivo 
 Desarrollar un sistema que satisfaga las necesidades al usuario y en el que podamos realizar un seguimiento de la correcta gestión de inventario con el fin de crear orden y facilitar la gestión de los usuarios que serán los encargados de ser beneficiados con dicho sistema.
 
-## Suposiciones y restricciones
-### Suposiciones:
-1. 	Capacitar a los administradores para el manejo correcto del sistema y que su uso sea lo más descifrable para el buen manejo del sistema.
-1. 	La información almacenada del sistema será totalmente resguardada por el sistema para poder esquivar el rapto de información y la huida de datos.
-1. 	El sistema será proceso eficiente en la gestión para la liga nacional.
-
- 
-### Restricciones:
-1. 	Solo los administradores pueden realizar cambios.
-1. 	Solo los administradores pueden acceder a la información de la base de datos.
- 
-## ENTREGABLES DEL PROYECTO
-### Fase 1
-1. 	Calendarios de trabajo
-1. 	Manual de usuario
-1. 	Documento del software
-1. 	Presupuesto al Usuario
-### Fase 2
-1. 	Recopilación de información.
-
-### Fase 3
-1. 	Presentación de los nuevos avances del software.
-1. 	Desarrollo de la base de datos.
-1. 	Verificación del sistema en el caso de que se presente fallas y modificaciones.
-
-## Evolución del plan del software
-El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
-Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
-
-
 ## Tecnologías
 En esta sección se definen brevemente las tecnologías a utilizar durante el proceso de desarrollo del proyecto.
 ### PHP: 
@@ -109,13 +79,6 @@ Es una biblioteca multiplataforma o conjunto de herramientas de código abierto 
 ## DIGRAMAS (UML)
 ![](https://i.ibb.co/7gtDwTD/Imagen2.png)
 ![](https://i.ibb.co/FwpQ109/Imagen3.png)
-
-### Actores primarios:
-1. 	Administrador, Vendedor
-1. 	Registrarse Venta
-1. 	Registro Productos
-1. 	Facturación
-1. 	Resultados
 
 ![](https://i.ibb.co/5RXCRtF/Imagen4.png)
 ![](https://i.ibb.co/YZpBhZF/Imagen5.png)
